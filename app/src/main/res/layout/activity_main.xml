@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+
+    <TextView
+        android:id="@+id/tv_fic"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/titulo_fic"
+        app:layout_constraintTop_toTopOf="parent"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/margen_general"
+        android:textSize="@dimen/tamaño_letra"/>
+
+    <ImageView
+        android:id="@+id/iv_logo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/logofic"
+        app:layout_constraintTop_toBottomOf="@id/tv_fic"
+        android:layout_marginTop="@dimen/margen_general"/>
+
+    <com.google.android.material.divider.MaterialDivider
+        android:id="@+id/divider"
+        android:layout_width="0dp"
+        android:layout_height="2dp"
+        app:layout_constraintTop_toBottomOf="@id/iv_logo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="@dimen/margen_general"
+        app:dividerColor="@color/black"
+        android:layout_marginStart="@dimen/margen_general"
+        android:layout_marginEnd="@dimen/margen_general"/>
+
+    <TextView
+        android:id="@+id/tv_proposito"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/proposito"
+        app:layout_constraintTop_toBottomOf="@id/divider"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/margen_pequeño"
+        android:textStyle="italic"/>
+
+    <TextView
+        android:id="@+id/tv_peso"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/inroducir_peso"
+        app:layout_constraintTop_toBottomOf="@id/tv_proposito"
+        android:layout_marginTop="@dimen/margen_pequeño"
+        android:layout_marginStart="@dimen/margen_general"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/et_peso"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="numberDecimal"
+        app:layout_constraintTop_toBottomOf="@id/tv_peso"
+        android:layout_marginStart="@dimen/margen_general"
+        android:layout_marginEnd="@dimen/margen_general"
+        android:hint="@string/ejemplo_50_3"/>
+
+    <TextView
+        android:id="@+id/tv_altura"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/introducir_altura"
+        app:layout_constraintTop_toBottomOf="@id/et_peso"
+        android:layout_marginTop="@dimen/margen_pequeño"
+        android:layout_marginStart="@dimen/margen_general"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/et_altura"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="numberDecimal"
+        app:layout_constraintTop_toBottomOf="@id/tv_altura"
+        android:layout_marginStart="@dimen/margen_general"
+        android:layout_marginEnd="@dimen/margen_general"
+        android:hint="@string/ejemplo_1_55"/>
+
+
+    <Button
+        android:id="@+id/btn_calcular"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/calcular_imc"
+        android:layout_marginTop="@dimen/margen_general"
+        app:layout_constraintTop_toBottomOf="@id/et_altura"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:backgroundTint="@color/black"/>
+
+    <TextView
+        android:id="@+id/tv_imc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/btn_calcular"
+        android:layout_marginTop="@dimen/margen_general"
+        android:gravity="center"/>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
